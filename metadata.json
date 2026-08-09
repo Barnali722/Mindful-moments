@@ -1,0 +1,6 @@
+{
+  "name": "Mindful Moments",
+  "description": "A soft minimalist wellness and mood tracking application with quick micro-breaks, progress analytics, and offline persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

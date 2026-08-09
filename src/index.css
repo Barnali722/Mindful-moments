@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0F1115;
+  --card-bg: #1A1D23;
+  --accent: #6366F1;
+  --text-dim: #94A3B8;
+  --text-main: #F8FAFC;
+  --border: #2D333F;
+  --error: #EF4444;
+  --success: #22C55E;
+}
+
+@layer utilities {
+  .ambient-shadow {
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), 0 0 1px rgba(255, 255, 255, 0.05);
+  }
+  .ambient-shadow-hover {
+    box-shadow: 0 20px 40px -10px rgba(99, 102, 241, 0.15), 0 0 12px rgba(99, 102, 241, 0.1);
+  }
+  .soft-shadow {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  }
+}
+
+@keyframes gentlePulse {
+  0% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.05); opacity: 0.85; }
+  100% { transform: scale(1); opacity: 0.5; }
+}
+
+.calm-circle {
+  animation: gentlePulse 4s infinite ease-in-out;
+}
+.calm-circle:nth-child(2) { animation-delay: 1s; }
+.calm-circle:nth-child(3) { animation-delay: 2s; }
+
+
